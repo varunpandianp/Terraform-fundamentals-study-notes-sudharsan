@@ -1,0 +1,1 @@
+bucket_name = "terraform-s3-bucket-practicals"
